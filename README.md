@@ -15,7 +15,7 @@ This service is a free, working replacement. Just swap the URL.
 
 ## 🚀 Live generator
 
-👉 **[https://gps-patents-coordinated-ethical.trycloudflare.com](https://gps-patents-coordinated-ethical.trycloudflare.com)**
+👉 **[https://stronger-raise-watched-appeals.trycloudflare.com](https://stronger-raise-watched-appeals.trycloudflare.com)**
 
 Enter your GitHub username, pick a theme, and copy the embed code.
 
@@ -24,7 +24,7 @@ Enter your GitHub username, pick a theme, and copy the embed code.
 Replace your broken stats card with:
 
 ```markdown
-![Your GitHub Stats](https://gps-patents-coordinated-ethical.trycloudflare.com/card?user=YOUR_USERNAME&theme=dark)
+![Your GitHub Stats](https://stronger-raise-watched-appeals.trycloudflare.com/card?user=YOUR_USERNAME&theme=dark)
 ```
 
 ### Query parameters
@@ -97,4 +97,4 @@ MIT — free for any use. Premium features require a one-time $1 license key.
 
 ---
 
-*Built with ❤️ — [Profile Card Pro](https://gps-patents-coordinated-ethical.trycloudflare.com) · My [GitHub Stats Card](https://github.com/astra-intelligence/github-stats-card)*
+*Built with ❤️ — [Profile Card Pro](https://stronger-raise-watched-appeals.trycloudflare.com) · My [GitHub Stats Card](https://github.com/astra-intelligence/github-stats-card)*
